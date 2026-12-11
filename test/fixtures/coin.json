@@ -1,0 +1,28 @@
+{
+  "id": "fixture-alpha",
+  "symbol": "fixa",
+  "name": "Fixture Alpha",
+  "platforms": { "solana": "Fixture111111111111111111111111111111111111" },
+  "links": { "homepage": ["https://example.invalid/fixture-alpha"] },
+  "market_data": {
+    "current_price": { "usd": 0.42 },
+    "market_cap": { "usd": 8000000 },
+    "fully_diluted_valuation": { "usd": 12000000 },
+    "total_volume": { "usd": 900000 },
+    "high_24h": { "usd": 0.45 },
+    "low_24h": { "usd": 0.36 },
+    "price_change_percentage_24h": 12.0,
+    "price_change_percentage_7d": 25.0,
+    "price_change_percentage_30d": 40.0,
+    "circulating_supply": 19000000,
+    "total_supply": 28000000,
+    "max_supply": 30000000,
+    "ath": { "usd": 3.5 },
+    "ath_change_percentage": { "usd": -88.0 },
+    "ath_date": { "usd": "2025-01-15T00:00:00.000Z" },
+    "atl": { "usd": 0.05 },
+    "atl_change_percentage": { "usd": 740.0 },
+    "atl_date": { "usd": "2025-06-01T00:00:00.000Z" },
+    "last_updated": "2026-12-11T05:00:00.000Z"
+  }
+}

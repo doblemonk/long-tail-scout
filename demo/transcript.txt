@@ -1,0 +1,30 @@
+══════════════════════════════════════════════════════════════
+  LONG TAIL SCOUT — demo
+  Solana long-tail research agent · data: CoinGecko API
+  Mode: public, no key @ https://api.coingecko.com/api/v3
+══════════════════════════════════════════════════════════════
+
+Step 1 — Scan the Solana long tail (paging down from the majors into the $250k–$50M band)…
+Fetched 200 tokens, 51 pass the filter.
+#  Token                                     Score  Price      Mcap     24h vol  24h
+-  ----------------------------------------  -----  ---------  -------  -------  -------
+1  WOO (WOO)                                 100.0  $0.015165  $28.15M  $32.63M  +52.51%
+2  Zerebro (ZEREBRO)                         69.7   $0.022445  $22.44M  $5.33M   -3.70%
+3  Rootstock Infrastructure Framework (RIF)  69.5   $0.036162  $36.16M  $7.54M   -4.29%
+4  Bless (BLESS)                             66.6   $0.014918  $27.47M  $6.81M   -10.58%
+5  Sushi (SUSHI)                             64.4   $0.125897  $36.10M  $12.28M  -3.06%
+
+Step 2 — Research brief for the top pick: WOO…
+── Research brief: WOO (WOO) ──────────────────────────
+Score 100/100  |  price $0.014900  |  mcap $27.66M  |  24h vol $32.12M
+24h +49.67%  |  7d +88.28%  |  30d +38.16%  |  ATH -99.16% (2021-11-15T05:44:18.000Z)
+Mint: Dz8VutERqbHR2aFL5A3s1Ky4dG1unJT1jUFXXPaY9ytX
+Top pools (Solana):
+  - WOO / USDC (meteora): liq $15.9K, 24h vol $863
+Verdict: Scores 100/100 — the strongest long-tail signal in this scan. Momentum is positive on both 24h (+49.67%) and 7d (+88.28%). Turnover is very high (116% of market cap traded in 24h) — attention is real, but so is the churn. Still -99.16% below its all-time high — a recovery story, not a breakout story. Deepest Solana pool: WOO / USDC on meteora ($15.9K liquidity). Research signal only, not financial advice. Verify before acting.
+Sources: GET /coins/woo-network (CoinGecko) — market_data, fetched 2026-12-11T05:48:14.217Z ; GeckoTerminal public API /networks/solana/tokens/{mint}?include=top_pools (CoinGecko onchain data, no key) — pools returned
+
+Markdown brief saved to briefs/woo-network.md
+
+Step 3 — Done. Every number above came from the CoinGecko API;
+nothing was invented. Set COINGECKO_API_KEY for the 500 RPM Analyst tier.

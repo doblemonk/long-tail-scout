@@ -1,0 +1,7 @@
+node_modules/
+.cache/
+briefs/
+.env
+demo/frames/
+*.log
+.DS_Store
